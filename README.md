@@ -11,10 +11,10 @@
 前提：Node >=22.20.0、npm、可用 Git，以及对本仓库及所选版本的访问权限。在真正的目标项目根目录执行：
 
 ```bash
-npx --yes skills@1.7.6 add "hankroldd/software-project-collaboration#87653ca86071c60f5b50ded469ef63078e19b1cc" --skill software-project-collaboration --agent claude-code --agent codex --agent opencode --yes
+npx --yes skills@1.7.6 add "hankroldd/software-project-collaboration#22d0e146eae37e8d51ffab310d1a7d8bf162ea35" --skill software-project-collaboration --agent claude-code --agent codex --agent opencode --yes
 ```
 
-这是一条首次项目安装命令。安装器版本与已公开的技能源提交分别固定。当前内容版本为 0.3.0；上面的完整 SHA 指向该版本的技能内容，主分支的说明性维护不会改变这个安装来源。当前尚未创建 v0.3.0 标签或 GitHub Release。
+这是一条首次项目安装命令。安装器版本与已公开的技能源提交分别固定。当前内容版本为 0.4.0；上面的完整 SHA 指向该版本的技能内容，主分支的说明性维护不会改变这个安装来源。当前尚未创建 v0.4.0 标签或 GitHub Release。
 
 **已有同名技能先检查。** `--yes` 接受同名覆盖，安装器会重建目标，不自动合并本地修改。默认 Codex 与 OpenCode 共用 `.agents/skills`，Claude 使用 `.claude/skills` 入口；`--copy` 使用独立副本，更新后需核对内容一致性。只需要部分宿主时移除相应 `--agent`，但这不阻止另一兼容宿主读取共享目录。
 
@@ -30,6 +30,7 @@ npx --yes skills@1.7.6 add "hankroldd/software-project-collaboration#87653ca8607
 - “为这个新项目初始化必要 docs，确认 spec、API 合同与第一个可运行纵向切片。”
 - “两个人和两个 agent 分做前后端，明确工作树、共享数据库、契约与集成人。”
 - “让 Codex、Claude Code 和 OpenCode 接续同一项目，整理消息确认、共享事实、状态更新与交接。”
+- “整理这个 Vue/Naive UI 工作台的设计与交互，按现有组件选资源，核对异步状态、动效和真实保存回读。”
 - “审查当前候选；结论绑定 BASE/HEAD，允许零发现，保留上次未关闭问题。”
 - “把这个功能部署到已授权环境，核运行版本、关键路径与回退条件。”
 
@@ -53,6 +54,21 @@ npx --yes skills@1.7.6 add "hankroldd/software-project-collaboration#87653ca8607
 | 文档职责、清楚表达、去 AI 味 | [文档与表达](skills/software-project-collaboration/references/12-docs-writing.md) |
 
 需求优先级、工程风险和缺陷严重度分别定义；已有项目等级先映射。本套 R0—R3 是用于选择流程的设计，不宣称行业统一分级。
+
+## 前端设计与社区资源
+
+版本 0.4.0 将一份前端资源清单整理为按需设计与验收方法，并逐项核查 17 个项目的官方来源、技术栈边界和许可。
+
+| 用途 | 资源与采用方式 |
+| --- | --- |
+| 设计判断 | UI UX Pro Max、Taste、Impeccable、Emil skills：提取页面目标、设计依据、内容和动效方法，适配已有工作流 |
+| 原型、样式与基础组件 | Penpot、shadcn/ui、Tailwind CSS、Radix Primitives、Lucide：按真实缺口及框架选择，保留设计和代码维护责任 |
+| 动效与常用交互 | Motion、Magic UI、Floating UI、Sonner、dnd-kit、Recharts：核当前版本、重复能力、键盘/触摸和数据语义 |
+| 预览与验收 | Storybook、Playwright：分别记录组件状态、真实业务路径和视觉证据，不把截图或 mock 当完整验收 |
+
+详见 [前端设计资源与固定来源](skills/software-project-collaboration/references/frontend-design-resources.md)。需要设计变更时使用 [UI 设计简报](skills/software-project-collaboration/assets/templates/ui-design-brief.md)，已有 spec 直接补字段；[Vue 工作台合成示例](skills/software-project-collaboration/assets/examples/frontend-resource-selection.md)展示选型、状态、动效和多 agent 交接。
+
+沿用项目已有主题和组件，不要求安装清单全部资源。设计专项也不另起主持者；上游强制 hooks、特定浏览器、固定双 agent 与绝对审美规则不作为本套默认门禁。小改动保持轻流程。
 
 ## 协作规则
 
@@ -103,6 +119,6 @@ python3 -m unittest discover -s skills/software-project-collaboration/scripts -p
 
 ## 来源与许可
 
-当前内容版本：0.3.0。采用 Agent Skills 的渐进加载方式，参考 Ponytail、Superpowers、OpenSpec、Spec Kit、官方宿主与工程文档，并明确采纳范围。详见[来源与采用边界](skills/software-project-collaboration/references/sources.md)及[第三方说明](THIRD_PARTY_NOTICES.md)。
+当前内容版本：0.4.0。采用 Agent Skills 的渐进加载方式，参考 Ponytail、Superpowers、OpenSpec、Spec Kit、官方宿主与工程文档，并明确采纳范围。详见[来源与采用边界](skills/software-project-collaboration/references/sources.md)及[第三方说明](THIRD_PARTY_NOTICES.md)。
 
 原创内容使用 [MIT](LICENSE)。技能子目录另含 `LICENSE.txt`，单技能安装时仍保留许可。贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；不要提交私人仓库证据、聊天摘录、客户信息或凭据。
