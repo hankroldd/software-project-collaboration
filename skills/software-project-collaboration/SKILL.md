@@ -3,7 +3,7 @@ name: software-project-collaboration
 description: 在真实软件项目中组织需求、设计、前后端开发、排障、审查验收、发布运维与接续协作。用于用户要求推进或接手仓库任务，以及多人、多agent、多harness协作；按风险读取模块，继承已有工作流，不用于泛技术问答。
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # 软件项目全栈协作
@@ -49,7 +49,7 @@ metadata:
 | 需求分级、范围、验收标准、变更 | [01 需求与规格](references/01-requirements-spec.md) |
 | 新项目、docs、AGENTS/CLAUDE、版本锁 | [02 项目初始化](references/02-project-bootstrap.md) |
 | 选型、复用、API、权限、数据和状态 | [03 架构与契约](references/03-architecture-contracts.md) |
-| 前端、UI、交互、滚动、可访问性、文案 | [04 前端与体验](references/04-frontend-ux.md) |
+| 前端、UI、交互、滚动、可访问性、文案 | [04 前端与体验](references/04-frontend-ux.md)；设计方法或组件选型时补 [前端设计资源](references/frontend-design-resources.md) |
 | 前后端纵向功能、依赖与范围控制 | [05 开发实现](references/05-implementation.md) |
 | 复现、因果定位、回归、反复出现的问题 | [06 根因排障](references/06-debugging.md) |
 | 测试、真实路径、CI、代码与近7天提交审查 | [07 验证与审查](references/07-verification-review.md) |

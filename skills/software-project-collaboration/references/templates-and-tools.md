@@ -14,7 +14,8 @@
 | task-card.md | 并行实现边界与输入输出 |
 | adr.md | 重要取舍和新增服务/依赖的代价 |
 | api-contract.md | API 信封、身份、错误、状态、幂等 |
-| ui-acceptance.md | 真实页面路径、主题、窗口、键盘、失败恢复 |
+| ui-design-brief.md | 按需记录页面任务、设计方向、资源取舍和动效合同；已有 spec 直接补字段 |
+| ui-acceptance.md | 真实页面路径、主题、窗口、键盘、失败恢复及可选视觉/动效证据 |
 | review.md | 独立审查、零发现、保留拒收与复核 |
 | evidence.json | 机器可核结构的证据清单；默认 NOT_RUN |
 | release-record.md | 源提交→产物→运行环境→验证→回退 |
@@ -79,6 +80,7 @@ scripts/prepare_repository.py --root PATH --repository OWNER/REPO --release-ref 
 - assets/examples/resource-retirement-spec.md：合成资源的退役、所有权、副本、历史和失败状态如何写成可验收spec。
 - assets/examples/dictionary-contract.md：响应信封缺陷如何做最小完整修复，并区分mock页面与真实服务证据。
 - assets/examples/multi-agent-information-flow.md：多个宿主在契约变化、消息确认、结果采纳和交接中维护同一项目事实。
+- assets/examples/frontend-resource-selection.md：Vue/Naive UI 工作台怎样选择设计资源、定义状态/动效并协作验收；不把 React 工具直接套进现有栈。
 
 它们用于解释写法，不代表目标项目当前合同或已授权变更。
 

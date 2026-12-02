@@ -61,8 +61,9 @@
 
 ### 浏览器验收
 
-- 先观察实际 DOM/可见状态，再使用 role、label 或稳定 test id 操作。
-- 等待明确业务状态或可见断言，不一律等 `networkidle`，不靠固定延时掩盖竞争。
+- 先观察实际 DOM/可见状态，再使用 role、label 或稳定 test id 操作，选择能唯一对应用户目标的作用域。
+- 利用自动等待和可重试的 Web 断言等待明确业务结果；不一律等 `networkidle`，不靠固定延时或 `force` 掩盖遮挡、禁用与竞争。
+- 动作满足可交互条件不代表保存完成；`toBeVisible()` 也不能单独证明内容在视觉上可辨识，动画后的关键内容还须观察。
 - 对持久化操作完成“操作→保存→重新获取/刷新→再次进入”，必要时核查实际数据。
 - 对发布功能完成“编辑→保存回读→发布→正式入口运行”，记录版本。
 - 以真实可访问的实例验证；模拟 UI 必须标为模拟，不能冒充目标环境验收。
@@ -70,6 +71,9 @@
 - 检查滚动容器、固定头尾、窄高度、弹窗和焦点；保存按钮必须可到达。
 - 失败时保存必要截图、trace、浏览器错误和失败请求；清理凭据与敏感业务内容。
 - 将截图绑定页面、状态、步骤和代码/运行版本；不把一张静态截图称为全链路通过。
+- 复用相关 story/组件测试时，说明静态数据、MSW、路由替换与真实服务边界；在浏览器里运行的 mock 仍不能证明真实权限、存储与完整链路。
+- 截图回归固定或记录浏览器、OS/容器、字体、主题、窗口及动态数据/动画策略；审查实际差异和基线变更，不能批量更新图片制造通过。
+- 动效改动按风险检查减少动态效果、快速中断、触摸与键盘；静态截图不能证明过渡、焦点顺序或性能。没有相关改动时不新增全套视觉工具链。
 
 ### 服务端验证
 
@@ -124,4 +128,6 @@
 - [Playwright 最佳实践](https://playwright.dev/docs/best-practices)
 - [Playwright 页面就绪与等待](https://playwright.dev/docs/api/class-page#page-wait-for-load-state)
 - [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer)
+- [Playwright 自动等待与可见条件](https://playwright.dev/docs/actionability)、[可重试断言](https://playwright.dev/docs/test-assertions)、[视觉比较](https://playwright.dev/docs/test-snapshots)
+- [组件、动效与测试资源的采用边界](frontend-design-resources.md)
 - [FastAPI 异步测试与 lifespan](https://fastapi.tiangolo.com/advanced/async-tests/)
