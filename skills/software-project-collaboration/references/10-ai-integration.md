@@ -110,7 +110,7 @@
 
 优先沉淀历史失败与高频任务，再补长资料、缺文件、矛盾信息、超时和异常格式。
 小型种子集只能说明已测试范围；报告分子/分母、样本分组与失败列表，不只报平均分。
-避免把专门为同一测试题写的答案放入提示词后再宣布泛化提升。
+避免把专门为同一测试题写的答案放入提示词后再宣布泛化提升。涉及复杂长程 Agent Harness 演进、反“只加不减”规则棘轮、单变量消融与原始过程断点归因时，详见 [Agent Harness 演进与 RSI 调研](agent-harness-evolution-and-rsi.md)。
 评判器先校准：格式、数字和状态用确定性检查，业务含义由明确量表与人工复核把关。
 辅助模型评审不能成为唯一事实证据；记录它与人工结论的分歧。
 
@@ -138,3 +138,5 @@
 - [Dify 用户标识边界](https://docs.dify.ai/en/api-reference/guides/end-user-identity)
 - [Anthropic Agent 评测方法](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 - [OWASP 提示注入与工具权限边界](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html)
+- [Agent Harness 演进与 RSI 调研](agent-harness-evolution-and-rsi.md)
+- [开源宿主定制与防漂移治理](open-source-customization-and-governance.md)

@@ -60,7 +60,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True, help="Destination directory; conflicting content is never overwritten")
     parser.add_argument("--repository", required=True, help="Proposed GitHub OWNER/REPO; no network lookup or creation")
-    parser.add_argument("--release-ref", default="v0.4.0", help="Proposed release tag or full SHA; not published by this script")
+    parser.add_argument("--release-ref", default="v0.5.0", help="Proposed release tag or full SHA; not published by this script")
     parser.add_argument("--apply", action="store_true", help="Create absent files only after the complete plan is conflict-free")
     args = parser.parse_args()
     try:

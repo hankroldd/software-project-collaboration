@@ -3,7 +3,7 @@ name: software-project-collaboration
 description: 在真实软件项目中组织需求、设计、前后端开发、排障、审查验收、发布运维与接续协作。用于用户要求推进或接手仓库任务，以及多人、多agent、多harness协作；按风险读取模块，继承已有工作流，不用于泛技术问答。
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # 软件项目全栈协作
@@ -48,14 +48,14 @@ metadata:
 | --- | --- |
 | 需求分级、范围、验收标准、变更 | [01 需求与规格](references/01-requirements-spec.md) |
 | 新项目、docs、AGENTS/CLAUDE、版本锁 | [02 项目初始化](references/02-project-bootstrap.md) |
-| 选型、复用、API、权限、数据和状态 | [03 架构与契约](references/03-architecture-contracts.md) |
+| 选型、复用、API、权限、数据和状态 | [03 架构与契约](references/03-architecture-contracts.md)；基于开源宿主二次开发、硬规格治理或建仓目录体系时补 [开源宿主定制与防漂移治理](references/open-source-customization-and-governance.md) |
 | 前端、UI、交互、滚动、可访问性、文案 | [04 前端与体验](references/04-frontend-ux.md)；设计方法或组件选型时补 [前端设计资源](references/frontend-design-resources.md) |
 | 前后端纵向功能、依赖与范围控制 | [05 开发实现](references/05-implementation.md) |
 | 复现、因果定位、回归、反复出现的问题 | [06 根因排障](references/06-debugging.md) |
 | 测试、真实路径、CI、代码与近7天提交审查 | [07 验证与审查](references/07-verification-review.md) |
 | Docker、离线包、升级迁移、部署、回退 | [08 发布部署](references/08-release-deployment.md) |
 | 日志、监控、故障、备份恢复、容量与成本 | [09 运维维护](references/09-operations.md) |
-| Dify/LLM/Agent、工具知识库、流式、质量 | [10 AI 集成与评测](references/10-ai-integration.md) |
+| Dify/LLM/Agent、工具知识库、流式、质量 | [10 AI 集成与评测](references/10-ai-integration.md)；演进 Agent Harness 或反规则堆积/过拟合时补 [Agent Harness 演进与 RSI 调研](references/agent-harness-evolution-and-rsi.md) |
 | 多人、多agent、多harness、跨仓与接续 | [11 协作与交接](references/11-parallel-handoff.md)；共享资源或接管时补 [协作协议](references/collaboration-protocol.md) |
 | 代理间通信、跨会话信息共享、项目记录维护 | [消息与项目共享信息](references/agent-communication-and-project-memory.md)；已有任务/文档系统继续承担主记录 |
 | 文档职责、清楚表达、去 AI 味、完成报告 | [12 文档与表达](references/12-docs-writing.md) |

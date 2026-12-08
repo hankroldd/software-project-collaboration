@@ -2,6 +2,12 @@
 
 ## __SKILL_VERSION__
 
+- 新增 [开源宿主二次开发、硬规格治理与多代理防漂移指南](skills/software-project-collaboration/references/open-source-customization-and-governance.md)，系统沉淀基于开源宿主平台定制化部署的适配器白名单、环境与容器最小权限隔离、六类常规高频生命周期稳定清单、动笔前七类前置对齐问题、七层唯一事实源 Spec 体系、可直接复用的项目目录结构树，以及开发组四步闭环与仓外只读 L1/L2/L3 累积预警机制。
+- 新增 [Agent Harness 演进、RSI 前沿调研与反“规则棘轮”工程方法论](skills/software-project-collaboration/references/agent-harness-evolution-and-rsi.md)，归档 2025–2026 年 AutoHarness / Meta-Harness / HarnessDev / DGM / AlphaEvolve / GEPA 等公开研究对照，剖析“只加不减”单向诊断模板与小样本高方差过拟合根因，沉淀“单变量假说卡 + 事前阈值 + 删规则不劣即删 + 原始过程断点指针 + 留出集零污染 + 思考档归因探针”四象限方法论。
+- 在入口技能、`03-architecture-contracts.md`、`10-ai-integration.md` 与 `sources.md` 建立按需加载路由与公开文献溯源，保持一个轻入口与十二个核心模块不变。
+
+## 0.4.0
+
 - 从关联 X 帖子的资源清单逐项核查 17 个前端项目，新增官方提交、许可、适用场景与不采用范围。
 - 将设计方向、资源选择、动效中断/减少动态效果、组件预览与视觉证据接入现有前端和验证模块。
 - 补充 Vue/React 适配、dnd-kit 新旧路线、shadcn 底层选择与离线资源边界，保持现有技术栈优先。

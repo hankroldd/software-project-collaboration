@@ -139,8 +139,8 @@ Claude 的 .claude-plugin/plugin.json 若放入个人/项目技能目录可改�
 需要首次生成完整候选时，在已审核的技能目录运行：
 
 ```bash
-python3 scripts/prepare_repository.py --root /ABSOLUTE/NEW-REPO --repository OWNER/REPO --release-ref v0.4.0
-python3 scripts/prepare_repository.py --root /ABSOLUTE/NEW-REPO --repository OWNER/REPO --release-ref v0.4.0 --apply
+python3 scripts/prepare_repository.py --root /ABSOLUTE/NEW-REPO --repository OWNER/REPO --release-ref v0.5.0
+python3 scripts/prepare_repository.py --root /ABSOLUTE/NEW-REPO --repository OWNER/REPO --release-ref v0.5.0 --apply
 ```
 
 该维护工具使用 assets/publishing 模板并复制一份技能核心；保留 skill-local LICENSE.txt，OpenAI 元数据只带 interface。它只创建本地候选，不查远端、不执行 Git、不创建仓库或 release；发现不同既有文件时整个计划拒绝写入，也不自动清理额外文件。

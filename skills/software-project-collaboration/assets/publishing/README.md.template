@@ -70,6 +70,13 @@ npx --yes skills@1.7.6 add "__REPOSITORY__#__RELEASE_REF__" --skill software-pro
 
 沿用项目已有主题和组件，不要求安装清单全部资源。设计专项也不另起主持者；上游强制 hooks、特定浏览器、固定双 agent 与绝对审美规则不作为本套默认门禁。小改动保持轻流程。
 
+## 开源宿主定制治理与 Agent Harness / RSI 实践
+
+版本 0.5.0 从多轮真实工程与前沿文献调研中沉淀两份按需深水区指南（全程脱敏通用，不含私有项目资料）：
+
+- [开源宿主二次开发、硬规格治理与多代理防漂移指南](skills/software-project-collaboration/references/open-source-customization-and-governance.md)：系统覆盖上游适配器白名单与离线锁版、在役环境隔离与容器最小权限、六类高频生命周期稳定性（多租户/多并行即时受理/多对话/续聊/新开/删对话与删项目）、动笔前七类必答前置对齐、七层唯一事实源 Spec 与可直接复用的目录结构树、双组四步闭环与仓外只读累积预警机制。
+- [Agent Harness 演进、RSI 前沿调研与反“规则棘轮”工程方法论](skills/software-project-collaboration/references/agent-harness-evolution-and-rsi.md)：梳理 2025–2026 年 AutoHarness / Meta-Harness / HarnessDev / DGM / AlphaEvolve / GEPA 等十余项公开研究，拆解“评测→找错→修 Prompt/Skill”滑向死规则堆积与过拟合的六处结构根因（含只会做加法的诊断模板陷阱），给出小样本高方差场景的红绿灯取舍与四象限落地方法（单变量假说卡、事前阈值、删规则“不劣即删”、原始过程断点指针、留出集零污染与单对思考档能力归因探针）。
+
 ## 协作规则
 
 共同任务明确目标、允许写入范围、BASE/HEAD、负责人、集成人和共享资源。同一工作树默认同一时间只有一个写入者；明确不交叠文件的并行例外仍需指定 Git、生成文件与公共记录的唯一维护者。独立工作树仍需分别安排端口、数据库、卷和外部副作用。

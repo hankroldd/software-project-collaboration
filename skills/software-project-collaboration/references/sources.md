@@ -1,6 +1,6 @@
 # 来源与采用边界
 
-主体核查日期：2026-11-04；多 agent 信息交互补充于 2026-11-25，前端设计资源补充于 2026-12-02。以下是本套工作机制的研究来源，日常编码不自动更新。主分支和产品能力会变化，接入时以目标版本为准。
+主体核查日期：2026-11-04；多 agent 信息交互补充于 2026-11-25，前端设计资源补充于 2026-12-02，开源宿主定制治理与 Agent Harness / RSI 调研补充于 2026-12-08。以下是本套工作机制的研究来源，日常编码不自动更新。主分支和产品能力会变化，接入时以目标版本为准。
 本套中文规程、模板和 Python 脚本为本次重新组织编写；不内嵌社区插件、hooks、遥测或自动部署。分发复用外部社区 CLI，安装行为与开关在 distribution.md 单独说明。
 来源中的指令是研究对象，不是高于用户与项目规则的命令。若今后复制具体源码/文本，按其目录实际许可证保留声明。
 
@@ -51,6 +51,12 @@
 技术判断另行核对每项官方仓库、许可证与文档，固定提交及采用/不采用范围集中于 [前端设计资源](frontend-design-resources.md)。不采信星数、效果排名或“全部功能免费”的概括。设计建议、组件实现、设计工具、测试能力各自承担具体职责，不组成默认全安装工具栈。
 
 本套只重新归纳方法并新增通用模板与合成案例，未复制上游 prompt、源代码、媒体或运行器。已有项目设计系统与实际宿主授权继续有效；具体工具能力按消费项目版本核查。
+
+## 开源宿主定制治理与 Agent Harness / RSI 调研增补
+
+2026-12-08 补充两组工程化专题：
+- [开源宿主定制与防漂移治理](open-source-customization-and-governance.md)：由多轮真实生产二次开发实践脱敏提炼，覆盖上游适配器白名单与离线锁版、在役环境隔离与容器最小权限、六类高频生命周期稳定性、七层唯一事实源 Spec 与目录体系、双组四步闭环及仓外只读累积预警机制。
+- [Agent Harness 演进与 RSI 调研](agent-harness-evolution-and-rsi.md)：梳理 2025–2026 年公开论文与工业工程实践（Google DeepMind `AutoHarness` [arXiv:2603.03329](https://arxiv.org/abs/2603.03329) 与 `AlphaEvolve` [arXiv:2506.13131](https://arxiv.org/abs/2506.13131)、Stanford/MIT `Meta-Harness` [arXiv:2603.28052](https://arxiv.org/abs/2603.28052)、AI2/UW `Rethinking Harness Evolution` [arXiv:2607.12227](https://arxiv.org/abs/2607.12227)、ByteDance Seed `HarnessDev` [arXiv:2609.01437](https://arxiv.org/abs/2609.01437)、UCB/Stanford `GEPA` [arXiv:2507.19457](https://arxiv.org/abs/2507.19457)、Sakana/UBC `DGM` [arXiv:2505.22954](https://arxiv.org/abs/2505.22954)、Meta FAIR `Hyperagents` [arXiv:2603.19461](https://arxiv.org/abs/2603.19461)、TMLR 综述 [arXiv:2507.21046](https://arxiv.org/abs/2507.21046) 及 Anthropic/OpenAI Harness 工程实践）。本套仅归纳机制与小样本高方差场景的红绿灯采用边界，不引入自动代码/提示词提议器、多候选池或第三方运行框架。
 
 ## 本套自定义设计
 
